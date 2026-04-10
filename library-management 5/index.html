@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Library Management System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="shell">
+    <header class="hero">
+      <div>
+        
+        <h1>Library Management System</h1>
+      
+      </div>
+      <div class="chips">
+       
+      </div>
+    </header>
+
+    <section class="grid two">
+      <article class="card">
+        <h2>Add Book</h2>
+        <form id="bookForm" class="stack">
+          <input id="bookTitle" type="text" placeholder="Book title" required />
+          <input id="bookAuthor" type="text" placeholder="Author" required />
+          <label for="bookType">Book Type</label>
+          <select id="bookType">
+            <option value="Book">Standard Book</option>
+            <option value="EBook">E-Book</option>
+            <option value="AudioBook">Audiobook</option>
+          </select>
+          <button type="submit">Add Book ✨</button>
+        </form>
+      </article>
+
+      <article class="card">
+        <h2>Add Member</h2>
+        <form id="memberForm" class="stack">
+          <input id="memberName" type="text" placeholder="Member name" required />
+          <input id="memberId" type="text" placeholder="Member ID" required />
+          <button type="submit">Add Member 💌</button>
+        </form>
+      </article>
+    </section>
+
+    <section class="grid two">
+      <article class="card">
+        <h2>Borrow / Return</h2>
+        <form id="borrowForm" class="stack">
+          <label for="borrowBook">Select Book</label>
+          <select id="borrowBook"></select>
+          <label for="borrowMember">Select Member</label>
+          <select id="borrowMember"></select>
+          <div class="button-row">
+            <button type="submit">Borrow Book</button>
+            <button id="returnBtn" type="button" class="alt">Return Selected</button>
+          </div>
+        </form>
+        
+      </article>
+
+      <article class="card">
+        <h2>OOP Notes</h2>
+        <ul class="pretty-list">
+          <li><strong>Book</strong>, <strong>EBook</strong>, and <strong>AudioBook</strong> show inheritance.</li>
+          <li><strong>#available</strong> and member fields show encapsulation.</li>
+          <li><strong>Library</strong> manages collections of objects through composition.</li>
+          
+        </ul>
+      </article>
+    </section>
+
+    <section class="grid two">
+      <article class="card">
+        <div class="section-head"><h2>Books</h2><span id="bookCount" class="pill"></span></div>
+        <div id="bookList" class="list"></div>
+      </article>
+      <article class="card">
+        <div class="section-head"><h2>Members</h2><span id="memberCount" class="pill"></span></div>
+        <div id="memberList" class="list"></div>
+      </article>
+    </section>
+
+    <section class="card">
+      <div class="section-head"><h2>Transaction History</h2><span class="pill">Borrow + Return</span></div>
+      <div id="transactionList" class="list"></div>
+    </section>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
